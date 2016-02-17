@@ -24,6 +24,7 @@ We will cover one chapter every two weeks, with the solutions to the exercises p
 
 ## Timetable
 
+The first Chapter review meeting is scheduled at 11:00AM on 10th March 2016. 
 We will attempt to cover one chapter of the book every two weeks, with a meeting at the end of the week to discuss what we've learned. For the every second week:
 
 1. **Thursday -> Tuesday**: Read the current week's chapter and submit solutions to the repository (see below) no later than 09:00 on the Wednesday
