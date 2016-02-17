@@ -17,7 +17,7 @@ We will cover one chapter every two weeks, with the solutions to the exercises p
 | John Watson     | jmw      | []() |
 | Qian Li         | qli      | [qianliok](https://github.com/qianliok) |
 | Jonathan Peace  | jxp      | [JPeace2](https://github.com/JPeace2) |
-| Daniele Labartino    | dtj      | []() |
+| Daniele Labartino    | dtj      | [IngDante](https://github.com/IngDante) |
 | Sebin George    | sxg      | [sebing](https://github.com/sebing) |
 | Pratyusha Doddapaneni  | pxd      | [dpratyusha](https://github.com/dpratyusha) |
 | Rafael Doblas    | rwd      | [LordRafa](https://github.com/LordRafa) |
