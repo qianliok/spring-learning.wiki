@@ -2,7 +2,7 @@
 
 From Feb 2016, members of the Dev Team are undertaking structured Spring Learning, covering the chapters in [Spring in Action, Third Edition](http://techbus.safaribooksonline.com/book/programming/java/9781935182351) book.
 
-We will cover one chapter every two weeks, with the solutions to the exercises pushed to the [spring-learning git repository](https://github.com/qianliok/spring-learning). We will re-use the [exercises created by the previous group](http://twiki.ed.datacash.com/twiki/bin/view/Datacash/SpringInActionTraining)
+We will cover one chapter every two weeks, with the solutions to the exercises pushed to the [spring-learning git repository](https://github.com/qianliok/spring-learning). We will re-use the [exercises created by the previous group](http://twiki.ed.datacash.com/twiki/bin/view/Datacash/SpringInActionTraining).
 
 ## Prerequisites
 
