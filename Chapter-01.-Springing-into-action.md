@@ -1,8 +1,6 @@
 ### Chapter 01. Springing into action
 
-Meeting Lead: qli
-
-
+## Tasks
 1. Read chapter 1 of Spring in Action (Third Edition).
 1. Create a mavenised, springified HelloWorld application. 
 
@@ -16,8 +14,8 @@ Meeting Lead: qli
 1. Get familiar with [Apache Maven](https://maven.apache.org/). We will be using this throughout the course.
 1. Download, install and get familiar with [Apache Derby](https://db.apache.org/derby/). We will use this in later weeks.
 
-
-
+## Review Schedule
+Meeting Lead: qli
 | **Targets &rarr; <br/> &darr; Reviewers** | qli | jmw | dxl | sxg | rwd | jxp | pxd |
 | ----------------------------------------- |:---:|:---:|:---:|:---:|:----:|:---:|:---:|
 | qli                                       | --- |  X  |  X  |     |      |     |     |
