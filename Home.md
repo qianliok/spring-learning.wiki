@@ -14,7 +14,7 @@ We will cover one chapter every two weeks, with the solutions to the exercises p
 
 | Name            | Username | Github ID         |
 | --------------- | -------- | ----------------- |
-| John Watson     | jmw      | []() |
+| John Watson     | jmw      | [jmwatsonuk](https://github.com/jmwatsonuk) |
 | Qian Li         | qli      | [qianliok](https://github.com/qianliok) |
 | Jonathan Peace  | jxp      | [JPeace2](https://github.com/JPeace2) |
 | Daniele Labartino    | dtj      | [IngDante](https://github.com/IngDante) |
