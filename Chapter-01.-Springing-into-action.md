@@ -13,12 +13,12 @@
 ### Review Schedule
 Meeting Lead: qli
 
-| **Targets &rarr; <br/> &darr; Reviewers** | qli | jmw | dxl | sxg | rwd | jxp | pxd |
-| ----------------------------------------- |:---:|:---:|:---:|:---:|:----:|:---:|:---:|
-| qli                                       | --- |  X  |  X  |     |      |     |     |
-| jmw                                       |     | --- |  X  |  X  |      |     |     |
-| dxl                                       |     |     | --- |  X  |  X   |     |     |
-| sxg                                       |     |     |     | --- |  X   |  X  |     |
-| rwd                                       |     |     |     |     | ---  |  X  |  X  |
-| jxp                                       |  X  |  X  |     |     |      | --- |     |
-| pxd                                       |     |  X  |   X  |    |      |     | ---  |
+| **Targets &rarr; <br/> &darr; Reviewers** | qli | jmw | dxl | sxg | rwd | pxd | 
+| ----------------------------------------- |:---:|:---:|:---:|:---:|:----:|:---:|
+| qli                                       | --- |  X  |  X  |     |      |     |
+| jmw                                       |     | --- |  X  |  X  |      |     |
+| dxl                                       |     |     | --- |  X  |  X   |     |     
+| sxg                                       |     |     |     | --- |  X   |  X  |     
+| rwd                                       |     |     |     |     | ---  |  X  |  
+| pxd                                       |  X  |  X  |     |     |      | --- |     
+
