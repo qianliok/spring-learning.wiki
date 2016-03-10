@@ -16,7 +16,6 @@ We will cover one chapter every two weeks, with the solutions to the exercises p
 | --------------- | -------- | ----------------- |
 | John Watson     | jmw      | [jmwatsonuk](https://github.com/jmwatsonuk) |
 | Qian Li         | qli      | [qianliok](https://github.com/qianliok) |
-| Jonathan Peace  | jxp      | [JPeace2](https://github.com/JPeace2) |
 | Daniele Labartino    | dtj      | [IngDante](https://github.com/IngDante) |
 | Sebin George    | sxg      | [sebing](https://github.com/sebing) |
 | Pratyusha Doddapaneni  | pxd      | [dpratyusha](https://github.com/dpratyusha) |
@@ -43,7 +42,7 @@ For each chapter, we will have a meeting lead to run that week's review meeting,
 * Create the 'reference' solution and push into master branch. 
 * And more? :)
 
-Meeting lead is selected in turns, as **qli->jmw->sxg->dxl->rwd->jxp->pxd**. If the meeting lead is not available for that week, the next people will act as the meeting lead in his/her turn. 
+Meeting lead is selected in turns, as **qli->jmw->sxg->dxl->rwd->pxd**. If the meeting lead is not available for that week, the next people will act as the meeting lead in his/her turn. 
 
 ## Task Submission
 
