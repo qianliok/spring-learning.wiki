@@ -1,0 +1,5 @@
+Topic 3 - Annotation-based Configuration
+The aim of week 3 is to take what you have done in week 2 and modify it to reduce the use of XML in favour of annotations and/or java configuration.
+Read chapter 3 of Spring in Action (Third Edition); "Minimizing XML configuration in Spring".
+Modify the existing solution to use annotations to wire your components rather than XML definition. Use automated discovery as well.
+(Optional) Go even further and use java configuration to reduce XML use even more.
